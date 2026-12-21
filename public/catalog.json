@@ -35,7 +35,7 @@
     }
   ],
   "source": "https://www.paulgraham.com/articles.html",
-  "checkedAt": "2026-12-20T12:26:39.517Z",
+  "checkedAt": "2026-12-21T15:34:05.105Z",
   "metadataPolicy": "Dates as supplied in essay headers. Approximate body word counts include footnotes. Reading time at 225 words/minute.",
   "essays": [
     {
@@ -59,7 +59,7 @@
         "Jessica Livingston",
         "Harj Taggar"
       ],
-      "checkedAt": "2026-11-21T14:43:07.148Z"
+      "checkedAt": "2026-12-21T15:34:05.253Z"
     },
     {
       "order": 2,
@@ -83,7 +83,7 @@
         "Harj Taggar",
         "Garry Tan"
       ],
-      "checkedAt": "2026-11-21T14:43:07.216Z"
+      "checkedAt": "2026-12-21T15:34:05.392Z"
     },
     {
       "order": 3,
@@ -102,7 +102,7 @@
         "Jessica Livingston",
         "Garry Tan"
       ],
-      "checkedAt": "2026-11-21T14:43:07.546Z"
+      "checkedAt": "2026-12-21T15:34:05.696Z"
     },
     {
       "order": 4,
@@ -123,7 +123,7 @@
         "Alex Tabarrok",
         "Harj Taggar"
       ],
-      "checkedAt": "2026-11-21T14:43:07.605Z"
+      "checkedAt": "2026-12-21T15:34:05.821Z"
     },
     {
       "order": 5,
@@ -150,7 +150,7 @@
         "Alex Tabarrok",
         "Garry Tan"
       ],
-      "checkedAt": "2026-11-21T14:43:07.953Z"
+      "checkedAt": "2026-12-21T15:34:06.193Z"
     },
     {
       "order": 6,
@@ -167,7 +167,7 @@
         "Jessica Livingston",
         "Michael Nielsen"
       ],
-      "checkedAt": "2026-11-21T14:43:07.991Z"
+      "checkedAt": "2026-12-21T15:34:06.253Z"
     },
     {
       "order": 7,
@@ -184,7 +184,7 @@
         "Jessica Livingston",
         "Courtenay Pipkin"
       ],
-      "checkedAt": "2026-11-21T14:43:08.345Z"
+      "checkedAt": "2026-12-21T15:34:06.640Z"
     },
     {
       "order": 8,
@@ -202,7 +202,7 @@
         "Jessica Livingston",
         "Robert Morris"
       ],
-      "checkedAt": "2026-11-21T14:43:08.382Z"
+      "checkedAt": "2026-12-21T15:34:06.691Z"
     },
     {
       "order": 9,
@@ -226,7 +226,7 @@
         "Garry Tan",
         "Tim Urban"
       ],
-      "checkedAt": "2026-11-21T14:43:08.746Z"
+      "checkedAt": "2026-12-21T15:34:07.128Z"
     },
     {
       "order": 10,
@@ -244,7 +244,7 @@
         "Ben Miller",
         "Robert Morris"
       ],
-      "checkedAt": "2026-11-21T14:43:08.769Z"
+      "checkedAt": "2026-12-21T15:34:07.131Z"
     },
     {
       "order": 11,
@@ -265,7 +265,7 @@
         "Harj Taggar",
         "Garry Tan"
       ],
-      "checkedAt": "2026-11-21T14:43:09.137Z"
+      "checkedAt": "2026-12-21T15:34:07.564Z"
     },
     {
       "order": 12,
@@ -288,7 +288,7 @@
         "Harj Taggar",
         "Garry Tan"
       ],
-      "checkedAt": "2026-11-21T14:43:09.160Z"
+      "checkedAt": "2026-12-21T15:34:07.559Z"
     },
     {
       "order": 13,
@@ -309,7 +309,7 @@
         "Harj Taggar",
         "Garry Tan"
       ],
-      "checkedAt": "2026-11-21T14:43:09.527Z"
+      "checkedAt": "2026-12-21T15:34:07.997Z"
     },
     {
       "order": 14,
@@ -323,7 +323,7 @@
       "format": "essay",
       "extractorVersion": 3,
       "draftReaders": [],
-      "checkedAt": "2026-11-21T14:43:09.565Z"
+      "checkedAt": "2026-12-21T15:34:08.001Z"
     },
     {
       "order": 15,
@@ -343,7 +343,7 @@
         "Harj Taggar",
         "Garry Tan"
       ],
-      "checkedAt": "2026-11-21T14:43:09.919Z"
+      "checkedAt": "2026-12-21T15:34:08.434Z"
     },
     {
       "order": 16,
@@ -364,7 +364,7 @@
         "Courtenay Pipkin",
         "Harj Taggar"
       ],
-      "checkedAt": "2026-11-21T14:43:09.959Z"
+      "checkedAt": "2026-12-21T15:34:08.438Z"
     },
     {
       "order": 17,
@@ -385,7 +385,7 @@
         "Harj Taggar",
         "Garry Tan"
       ],
-      "checkedAt": "2026-11-21T14:43:10.312Z"
+      "checkedAt": "2026-12-21T15:34:08.919Z"
     },
     {
       "order": 18,
@@ -419,7 +419,7 @@
         "Garry Tan",
         "my younger son for suggestions and"
       ],
-      "checkedAt": "2026-11-21T14:43:10.372Z"
+      "checkedAt": "2026-12-21T15:34:08.937Z"
     },
     {
       "order": 19,
@@ -433,7 +433,7 @@
       "format": "essay",
       "extractorVersion": 3,
       "draftReaders": [],
-      "checkedAt": "2026-11-21T14:43:10.707Z"
+      "checkedAt": "2026-12-21T15:34:09.354Z"
     },
     {
       "order": 20,
@@ -447,7 +447,7 @@
       "format": "essay",
       "extractorVersion": 3,
       "draftReaders": [],
-      "checkedAt": "2026-11-21T14:43:10.762Z"
+      "checkedAt": "2026-12-21T15:34:09.370Z"
     },
     {
       "order": 21,
@@ -466,7 +466,7 @@
         "Robert Morris",
         "Michael Nielsen"
       ],
-      "checkedAt": "2026-11-21T14:43:11.094Z"
+      "checkedAt": "2026-12-21T15:34:09.790Z"
     },
     {
       "order": 22,
@@ -486,7 +486,7 @@
         "Robert Morris",
         "Michael Nielsen"
       ],
-      "checkedAt": "2026-11-21T14:43:11.151Z"
+      "checkedAt": "2026-12-21T15:34:09.806Z"
     },
     {
       "order": 23,
@@ -505,7 +505,7 @@
         "Harj Taggar",
         "Garry Tan"
       ],
-      "checkedAt": "2026-11-21T14:43:11.488Z"
+      "checkedAt": "2026-12-21T15:34:10.222Z"
     },
     {
       "order": 24,
@@ -531,7 +531,7 @@
         "Robert Morris",
         "Garry Tan"
       ],
-      "checkedAt": "2026-11-21T14:43:11.541Z"
+      "checkedAt": "2026-12-21T15:34:10.246Z"
     },
     {
       "order": 25,
@@ -549,7 +549,7 @@
         "Patrick Collison",
         "Robert Morris"
       ],
-      "checkedAt": "2026-11-21T14:43:11.885Z"
+      "checkedAt": "2026-12-21T15:34:10.660Z"
     },
     {
       "order": 26,
@@ -568,7 +568,7 @@
         "Jessica Livingston",
         "Robert Morris"
       ],
-      "checkedAt": "2026-11-21T14:43:11.929Z"
+      "checkedAt": "2026-12-21T15:34:10.673Z"
     },
     {
       "order": 27,
@@ -589,7 +589,7 @@
         "Michael Nielsen",
         "Lisa Randall"
       ],
-      "checkedAt": "2026-11-21T14:43:12.275Z"
+      "checkedAt": "2026-12-21T15:34:11.095Z"
     },
     {
       "order": 28,
@@ -609,7 +609,7 @@
         "Amjad Masad",
         "Robert Morris"
       ],
-      "checkedAt": "2026-11-21T14:43:12.315Z"
+      "checkedAt": "2026-12-21T15:34:11.112Z"
     },
     {
       "order": 29,
@@ -631,7 +631,7 @@
         "Geoff Ralston",
         "Harj Taggar"
       ],
-      "checkedAt": "2026-11-21T14:43:12.668Z"
+      "checkedAt": "2026-12-21T15:34:11.542Z"
     },
     {
       "order": 30,
@@ -651,7 +651,7 @@
         "Jessica Livingston",
         "Peter Norvig"
       ],
-      "checkedAt": "2026-11-21T14:43:12.709Z"
+      "checkedAt": "2026-12-21T15:34:11.549Z"
     },
     {
       "order": 31,
@@ -672,7 +672,7 @@
         "Amjad Masad",
         "Robert Morris"
       ],
-      "checkedAt": "2026-11-21T14:43:13.058Z"
+      "checkedAt": "2026-12-21T15:34:11.979Z"
     },
     {
       "order": 32,
@@ -693,7 +693,7 @@
         "Jessica Livingston",
         "Robert Morris"
       ],
-      "checkedAt": "2026-11-21T14:43:13.097Z"
+      "checkedAt": "2026-12-21T15:34:11.981Z"
     },
     {
       "order": 33,
@@ -707,7 +707,7 @@
       "format": "essay",
       "extractorVersion": 3,
       "draftReaders": [],
-      "checkedAt": "2026-11-21T14:43:13.446Z"
+      "checkedAt": "2026-12-21T15:34:12.411Z"
     },
     {
       "order": 34,
@@ -725,7 +725,7 @@
         "Jessica Livingston",
         "Don Knight"
       ],
-      "checkedAt": "2026-11-21T14:43:13.488Z"
+      "checkedAt": "2026-12-21T15:34:12.418Z"
     },
     {
       "order": 35,
@@ -746,7 +746,7 @@
         "Russ Roberts",
         "Alex Tabarrok"
       ],
-      "checkedAt": "2026-11-21T14:43:13.838Z"
+      "checkedAt": "2026-12-21T15:34:12.847Z"
     },
     {
       "order": 36,
@@ -760,7 +760,7 @@
       "format": "essay",
       "extractorVersion": 3,
       "draftReaders": [],
-      "checkedAt": "2026-11-21T14:43:13.873Z"
+      "checkedAt": "2026-12-21T15:34:12.853Z"
     },
     {
       "order": 37,
@@ -779,7 +779,7 @@
         "Trevor Blackwell",
         "Edith Elliot"
       ],
-      "checkedAt": "2026-11-21T14:43:14.227Z"
+      "checkedAt": "2026-12-21T15:34:13.284Z"
     },
     {
       "order": 38,
@@ -802,7 +802,7 @@
         "Robert Morris",
         "Harj Taggar"
       ],
-      "checkedAt": "2026-11-21T14:43:14.366Z"
+      "checkedAt": "2026-12-21T15:34:13.349Z"
     },
     {
       "order": 39,
@@ -824,7 +824,7 @@
         "Harj Taggar",
         "Kyle Vogt"
       ],
-      "checkedAt": "2026-11-21T14:43:14.620Z"
+      "checkedAt": "2026-12-21T15:34:13.720Z"
     },
     {
       "order": 40,
@@ -844,7 +844,7 @@
         "Geoff Ralston",
         "Harj Taggar"
       ],
-      "checkedAt": "2026-11-21T14:43:14.789Z"
+      "checkedAt": "2026-12-21T15:34:13.784Z"
     },
     {
       "order": 41,
@@ -858,7 +858,7 @@
       "format": "essay",
       "extractorVersion": 3,
       "draftReaders": [],
-      "checkedAt": "2026-11-21T14:43:15.006Z"
+      "checkedAt": "2026-12-21T15:34:14.147Z"
     },
     {
       "order": 42,
@@ -880,7 +880,7 @@
         "Harj Taggar",
         "Peter Thiel"
       ],
-      "checkedAt": "2026-11-21T14:43:15.181Z"
+      "checkedAt": "2026-12-21T15:34:14.216Z"
     },
     {
       "order": 43,
@@ -901,7 +901,7 @@
         "Michael Nielsen",
         "Lisa Randall"
       ],
-      "checkedAt": "2026-11-21T14:43:15.398Z"
+      "checkedAt": "2026-12-21T15:34:14.581Z"
     },
     {
       "order": 44,
@@ -915,7 +915,7 @@
       "format": "essay",
       "extractorVersion": 3,
       "draftReaders": [],
-      "checkedAt": "2026-11-21T14:43:15.577Z"
+      "checkedAt": "2026-12-21T15:34:14.653Z"
     },
     {
       "order": 45,
@@ -939,7 +939,7 @@
         "Geoff Ralston",
         "Harj Taggar"
       ],
-      "checkedAt": "2026-11-21T14:43:15.790Z"
+      "checkedAt": "2026-12-21T15:34:15.018Z"
     },
     {
       "order": 46,
@@ -964,7 +964,7 @@
         "Max Roser",
         "Harj Taggar"
       ],
-      "checkedAt": "2026-11-21T14:43:15.965Z"
+      "checkedAt": "2026-12-21T15:34:15.087Z"
     },
     {
       "order": 47,
@@ -978,7 +978,7 @@
       "format": "essay",
       "extractorVersion": 3,
       "draftReaders": [],
-      "checkedAt": "2026-11-21T14:43:16.178Z"
+      "checkedAt": "2026-12-21T15:34:15.444Z"
     },
     {
       "order": 48,
@@ -997,7 +997,7 @@
         "Jessica Livingston",
         "Robert Morris"
       ],
-      "checkedAt": "2026-11-21T14:43:16.355Z"
+      "checkedAt": "2026-12-21T15:34:15.517Z"
     },
     {
       "order": 49,
@@ -1011,7 +1011,7 @@
       "format": "essay",
       "extractorVersion": 3,
       "draftReaders": [],
-      "checkedAt": "2026-11-21T14:43:16.569Z"
+      "checkedAt": "2026-12-21T15:34:15.880Z"
     },
     {
       "order": 50,
@@ -1036,7 +1036,7 @@
         "Harj Taggar",
         "Peter Thiel"
       ],
-      "checkedAt": "2026-11-21T14:43:16.740Z"
+      "checkedAt": "2026-12-21T15:34:15.946Z"
     },
     {
       "order": 51,
@@ -1058,7 +1058,7 @@
         "Ryan Petersen",
         "Harj Taggar"
       ],
-      "checkedAt": "2026-11-21T14:43:16.954Z"
+      "checkedAt": "2026-12-21T15:34:16.322Z"
     },
     {
       "order": 52,
@@ -1072,7 +1072,7 @@
       "format": "essay",
       "extractorVersion": 3,
       "draftReaders": [],
-      "checkedAt": "2026-11-21T14:43:17.131Z"
+      "checkedAt": "2026-12-21T15:34:16.377Z"
     },
     {
       "order": 53,
@@ -1090,7 +1090,7 @@
         "Jessica Livingston",
         "Robert Morris"
       ],
-      "checkedAt": "2026-11-21T14:43:17.349Z"
+      "checkedAt": "2026-12-21T15:34:16.750Z"
     },
     {
       "order": 54,
@@ -1111,7 +1111,7 @@
         "Robert Morris",
         "Harj Taggar"
       ],
-      "checkedAt": "2026-11-21T14:43:17.520Z"
+      "checkedAt": "2026-12-21T15:34:16.817Z"
     },
     {
       "order": 55,
@@ -1125,7 +1125,7 @@
       "format": "essay",
       "extractorVersion": 3,
       "draftReaders": [],
-      "checkedAt": "2026-11-21T14:43:17.740Z"
+      "checkedAt": "2026-12-21T15:34:17.183Z"
     },
     {
       "order": 56,
@@ -1149,7 +1149,7 @@
         "Lisa Randall",
         "Zak Stone"
       ],
-      "checkedAt": "2026-11-21T14:43:17.913Z"
+      "checkedAt": "2026-12-21T15:34:17.252Z"
     },
     {
       "order": 57,
@@ -1167,7 +1167,7 @@
         "Patrick Collison",
         "Jessica Livingston"
       ],
-      "checkedAt": "2026-11-21T14:43:18.132Z"
+      "checkedAt": "2026-12-21T15:34:17.617Z"
     },
     {
       "order": 58,
@@ -1181,7 +1181,7 @@
       "format": "essay",
       "extractorVersion": 3,
       "draftReaders": [],
-      "checkedAt": "2026-11-21T14:43:18.301Z"
+      "checkedAt": "2026-12-21T15:34:17.682Z"
     },
     {
       "order": 59,
@@ -1195,7 +1195,7 @@
       "format": "essay",
       "extractorVersion": 3,
       "draftReaders": [],
-      "checkedAt": "2026-11-21T14:43:18.513Z"
+      "checkedAt": "2026-12-21T15:34:18.044Z"
     },
     {
       "order": 60,
@@ -1212,7 +1212,7 @@
         "Charlie Cheever",
         "Jessica Livingston"
       ],
-      "checkedAt": "2026-11-21T14:43:18.697Z"
+      "checkedAt": "2026-12-21T15:34:18.121Z"
     },
     {
       "order": 61,
@@ -1229,7 +1229,7 @@
         "Jessica Livingston",
         "Geoff Ralston"
       ],
-      "checkedAt": "2026-11-21T14:43:18.908Z"
+      "checkedAt": "2026-12-21T15:34:18.480Z"
     },
     {
       "order": 62,
@@ -1255,7 +1255,7 @@
         "Max Roser",
         "Alexia Tsotsis"
       ],
-      "checkedAt": "2026-11-21T14:43:19.090Z"
+      "checkedAt": "2026-12-21T15:34:18.557Z"
     },
     {
       "order": 63,
@@ -1286,7 +1286,7 @@
         "Alexia Tsotsis",
         "Qasar Younis"
       ],
-      "checkedAt": "2026-11-21T14:43:19.308Z"
+      "checkedAt": "2026-12-21T15:34:18.998Z"
     },
     {
       "order": 64,
@@ -1311,7 +1311,7 @@
         "Geoff Ralston",
         "Harj Taggar"
       ],
-      "checkedAt": "2026-11-21T14:43:19.481Z"
+      "checkedAt": "2026-12-21T15:34:18.990Z"
     },
     {
       "order": 65,
@@ -1329,7 +1329,7 @@
         "Jessica Livingston",
         "Geoff Ralston"
       ],
-      "checkedAt": "2026-11-21T14:43:19.695Z"
+      "checkedAt": "2026-12-21T15:34:19.422Z"
     },
     {
       "order": 66,
@@ -1346,7 +1346,7 @@
         "Patrick Collison",
         "Jessica Livingston"
       ],
-      "checkedAt": "2026-11-21T14:43:19.868Z"
+      "checkedAt": "2026-12-21T15:34:19.429Z"
     },
     {
       "order": 67,
@@ -1366,7 +1366,7 @@
         "Jessica Livingston",
         "Geoff Ralston"
       ],
-      "checkedAt": "2026-11-21T14:43:20.082Z"
+      "checkedAt": "2026-12-21T15:34:19.858Z"
     },
     {
       "order": 68,
@@ -1385,7 +1385,7 @@
         "Jessica Livingston",
         "Geoff Ralston"
       ],
-      "checkedAt": "2026-11-21T14:43:20.259Z"
+      "checkedAt": "2026-12-21T15:34:19.871Z"
     },
     {
       "order": 69,
@@ -1403,7 +1403,7 @@
         "Jessica Livingston",
         "Geoff Ralston"
       ],
-      "checkedAt": "2026-11-21T14:43:20.470Z"
+      "checkedAt": "2026-12-21T15:34:20.295Z"
     },
     {
       "order": 70,
@@ -1417,7 +1417,7 @@
       "format": "essay",
       "extractorVersion": 3,
       "draftReaders": [],
-      "checkedAt": "2026-11-21T14:43:20.649Z"
+      "checkedAt": "2026-12-21T15:34:20.301Z"
     },
     {
       "order": 71,
@@ -1434,7 +1434,7 @@
         "Sam Altman",
         "Jessica Livingston"
       ],
-      "checkedAt": "2026-11-21T14:43:20.859Z"
+      "checkedAt": "2026-12-21T15:34:20.730Z"
     },
     {
       "order": 72,
@@ -1454,7 +1454,7 @@
         "Robert Morris",
         "my father"
       ],
-      "checkedAt": "2026-11-21T14:43:21.040Z"
+      "checkedAt": "2026-12-21T15:34:20.739Z"
     },
     {
       "order": 73,
@@ -1473,7 +1473,7 @@
         "Geoff Ralston",
         "Qasar Younis"
       ],
-      "checkedAt": "2026-11-21T14:43:21.248Z"
+      "checkedAt": "2026-12-21T15:34:21.179Z"
     },
     {
       "order": 74,
@@ -1495,7 +1495,7 @@
         "Fred Wilson",
         "Qasar Younis"
       ],
-      "checkedAt": "2026-11-21T14:43:21.430Z"
+      "checkedAt": "2026-12-21T15:34:21.186Z"
     },
     {
       "order": 75,
@@ -1513,7 +1513,7 @@
         "Patrick Collison",
         "Robert Morris"
       ],
-      "checkedAt": "2026-11-21T14:43:21.637Z"
+      "checkedAt": "2026-12-21T15:34:21.636Z"
     },
     {
       "order": 76,
@@ -1531,7 +1531,7 @@
         "Jessica Livingston",
         "Robert Morris"
       ],
-      "checkedAt": "2026-11-21T14:43:21.825Z"
+      "checkedAt": "2026-12-21T15:34:21.627Z"
     },
     {
       "order": 77,
@@ -1550,7 +1550,7 @@
         "Jessica Livingston",
         "Geoff Ralston"
       ],
-      "checkedAt": "2026-11-21T14:43:22.026Z"
+      "checkedAt": "2026-12-21T15:34:22.075Z"
     },
     {
       "order": 78,
@@ -1572,7 +1572,7 @@
         "Geoff Ralston",
         "Fred Wilson"
       ],
-      "checkedAt": "2026-11-21T14:43:22.214Z"
+      "checkedAt": "2026-12-21T15:34:22.071Z"
     },
     {
       "order": 79,
@@ -1595,7 +1595,7 @@
         "Geoff Ralston",
         "Fred Wilson"
       ],
-      "checkedAt": "2026-11-21T14:43:22.422Z"
+      "checkedAt": "2026-12-21T15:34:22.571Z"
     },
     {
       "order": 80,
@@ -1637,7 +1637,7 @@
         "Garry Tan",
         "Nick Tomarello"
       ],
-      "checkedAt": "2026-11-21T14:43:22.615Z"
+      "checkedAt": "2026-12-21T15:34:22.586Z"
     },
     {
       "order": 81,
@@ -1656,7 +1656,7 @@
         "Geoff Ralston",
         "Garry Tan"
       ],
-      "checkedAt": "2026-11-21T14:43:22.813Z"
+      "checkedAt": "2026-12-21T15:34:22.999Z"
     },
     {
       "order": 82,
@@ -1690,7 +1690,7 @@
         "Fred Wilson",
         "Qasar Younis"
       ],
-      "checkedAt": "2026-11-21T14:43:23.012Z"
+      "checkedAt": "2026-12-21T15:34:23.021Z"
     },
     {
       "order": 83,
@@ -1713,7 +1713,7 @@
         "Geoff Ralston",
         "Garry Tan"
       ],
-      "checkedAt": "2026-11-21T14:43:23.206Z"
+      "checkedAt": "2026-12-21T15:34:23.490Z"
     },
     {
       "order": 84,
@@ -1736,7 +1736,7 @@
         "Geoff Ralston",
         "Garry Tan"
       ],
-      "checkedAt": "2026-11-21T14:43:23.403Z"
+      "checkedAt": "2026-12-21T15:34:23.455Z"
     },
     {
       "order": 85,
@@ -1758,7 +1758,7 @@
         "Garry Tan",
         "Harj Taggar"
       ],
-      "checkedAt": "2026-11-21T14:43:23.602Z"
+      "checkedAt": "2026-12-21T15:34:23.955Z"
     },
     {
       "order": 86,
@@ -1781,7 +1781,7 @@
         "Harj Taggar",
         "Garry Tan"
       ],
-      "checkedAt": "2026-11-21T14:43:23.784Z"
+      "checkedAt": "2026-12-21T15:34:23.922Z"
     },
     {
       "order": 87,
@@ -1803,7 +1803,7 @@
         "Geoff Ralston",
         "Harj Taggar"
       ],
-      "checkedAt": "2026-11-21T14:43:24.005Z"
+      "checkedAt": "2026-12-21T15:34:24.361Z"
     },
     {
       "order": 88,
@@ -1824,7 +1824,7 @@
         "Geoff Ralston",
         "Harj Taggar"
       ],
-      "checkedAt": "2026-11-21T14:43:24.173Z"
+      "checkedAt": "2026-12-21T15:34:24.384Z"
     },
     {
       "order": 89,
@@ -1838,7 +1838,7 @@
       "format": "essay",
       "extractorVersion": 3,
       "draftReaders": [],
-      "checkedAt": "2026-11-21T14:43:24.394Z"
+      "checkedAt": "2026-12-21T15:34:24.798Z"
     },
     {
       "order": 90,
@@ -1855,7 +1855,7 @@
         "Sam Altman",
         "Robert Morris"
       ],
-      "checkedAt": "2026-11-21T14:43:24.563Z"
+      "checkedAt": "2026-12-21T15:34:24.818Z"
     },
     {
       "order": 91,
@@ -1869,7 +1869,7 @@
       "format": "essay",
       "extractorVersion": 3,
       "draftReaders": [],
-      "checkedAt": "2026-11-21T14:43:24.783Z"
+      "checkedAt": "2026-12-21T15:34:25.230Z"
     },
     {
       "order": 92,
@@ -1886,7 +1886,7 @@
         "Sam Altman",
         "Geoff Ralston"
       ],
-      "checkedAt": "2026-11-21T14:43:24.951Z"
+      "checkedAt": "2026-12-21T15:34:25.257Z"
     },
     {
       "order": 93,
@@ -1910,7 +1910,7 @@
         "Harj Taggar",
         "Garry Tan"
       ],
-      "checkedAt": "2026-11-21T14:43:25.171Z"
+      "checkedAt": "2026-12-21T15:34:25.661Z"
     },
     {
       "order": 94,
@@ -1932,7 +1932,7 @@
         "Harj Taggar",
         "Garry Tan"
       ],
-      "checkedAt": "2026-11-21T14:43:25.340Z"
+      "checkedAt": "2026-12-21T15:34:25.683Z"
     },
     {
       "order": 95,
@@ -1954,7 +1954,7 @@
         "Emmett Shear",
         "Harj Taggar"
       ],
-      "checkedAt": "2026-11-21T14:43:25.561Z"
+      "checkedAt": "2026-12-21T15:34:26.096Z"
     },
     {
       "order": 96,
@@ -1968,7 +1968,7 @@
       "format": "essay",
       "extractorVersion": 3,
       "draftReaders": [],
-      "checkedAt": "2026-11-21T14:43:25.743Z"
+      "checkedAt": "2026-12-21T15:34:26.119Z"
     },
     {
       "order": 97,
@@ -1987,7 +1987,7 @@
         "Jessica Livingston",
         "Harj Taggar"
       ],
-      "checkedAt": "2026-11-21T14:43:25.950Z"
+      "checkedAt": "2026-12-21T15:34:26.528Z"
     },
     {
       "order": 98,
@@ -2001,7 +2001,7 @@
       "format": "essay",
       "extractorVersion": 3,
       "draftReaders": [],
-      "checkedAt": "2026-11-21T14:43:26.131Z"
+      "checkedAt": "2026-12-21T15:34:26.546Z"
     },
     {
       "order": 99,
@@ -2015,7 +2015,7 @@
       "format": "essay",
       "extractorVersion": 3,
       "draftReaders": [],
-      "checkedAt": "2026-11-21T14:43:26.344Z"
+      "checkedAt": "2026-12-21T15:34:26.965Z"
     },
     {
       "order": 100,
@@ -2041,7 +2041,7 @@
         "Jessica Livingston",
         "Fred Wilson"
       ],
-      "checkedAt": "2026-11-21T14:43:26.518Z"
+      "checkedAt": "2026-12-21T15:34:26.986Z"
     },
     {
       "order": 101,
@@ -2060,7 +2060,7 @@
         "Jessica Livingston",
         "Robert Morris"
       ],
-      "checkedAt": "2026-11-21T14:43:26.728Z"
+      "checkedAt": "2026-12-21T15:34:27.392Z"
     },
     {
       "order": 102,
@@ -2077,7 +2077,7 @@
         "Jessica Livingston",
         "Chris Steiner"
       ],
-      "checkedAt": "2026-11-21T14:43:26.909Z"
+      "checkedAt": "2026-12-21T15:34:27.416Z"
     },
     {
       "order": 103,
@@ -2099,7 +2099,7 @@
         "Jessica Livingston",
         "Harj Taggar"
       ],
-      "checkedAt": "2026-11-21T14:43:27.123Z"
+      "checkedAt": "2026-12-21T15:34:27.833Z"
     },
     {
       "order": 104,
@@ -2118,7 +2118,7 @@
         "Patrick Collison",
         "Jessica Livingston"
       ],
-      "checkedAt": "2026-11-21T14:43:27.301Z"
+      "checkedAt": "2026-12-21T15:34:27.856Z"
     },
     {
       "order": 105,
@@ -2141,7 +2141,7 @@
         "Harj Taggar",
         "Fred Wilson"
       ],
-      "checkedAt": "2026-11-21T14:43:27.507Z"
+      "checkedAt": "2026-12-21T15:34:28.268Z"
     },
     {
       "order": 106,
@@ -2159,7 +2159,7 @@
         "Jessica Livingston",
         "Geoff Ralston"
       ],
-      "checkedAt": "2026-11-21T14:43:27.694Z"
+      "checkedAt": "2026-12-21T15:34:28.296Z"
     },
     {
       "order": 107,
@@ -2194,7 +2194,7 @@
         "Harj Taggar",
         "Fred Wilson"
       ],
-      "checkedAt": "2026-11-21T14:43:27.897Z"
+      "checkedAt": "2026-12-21T15:34:28.702Z"
     },
     {
       "order": 108,
@@ -2213,7 +2213,7 @@
         "Jessica Livingston",
         "Robert Morris"
       ],
-      "checkedAt": "2026-11-21T14:43:28.081Z"
+      "checkedAt": "2026-12-21T15:34:28.727Z"
     },
     {
       "order": 109,
@@ -2232,7 +2232,7 @@
         "Jessica Livingston",
         "Robert Morris"
       ],
-      "checkedAt": "2026-11-21T14:43:28.284Z"
+      "checkedAt": "2026-12-21T15:34:29.135Z"
     },
     {
       "order": 110,
@@ -2252,7 +2252,7 @@
         "Jessica Livingston",
         "Robert Morris"
       ],
-      "checkedAt": "2026-11-21T14:43:28.472Z"
+      "checkedAt": "2026-12-21T15:34:29.162Z"
     },
     {
       "order": 111,
@@ -2270,7 +2270,7 @@
         "Trevor Blackwell",
         "Jessica Livingston"
       ],
-      "checkedAt": "2026-11-21T14:43:28.964Z"
+      "checkedAt": "2026-12-21T15:34:29.573Z"
     },
     {
       "order": 112,
@@ -2300,7 +2300,7 @@
         "Savraj Singh",
         "Jared Tame"
       ],
-      "checkedAt": "2026-11-21T14:43:29.003Z"
+      "checkedAt": "2026-12-21T15:34:29.596Z"
     },
     {
       "order": 113,
@@ -2314,7 +2314,7 @@
       "format": "essay",
       "extractorVersion": 3,
       "draftReaders": [],
-      "checkedAt": "2026-11-21T14:43:29.365Z"
+      "checkedAt": "2026-12-21T15:34:30.064Z"
     },
     {
       "order": 114,
@@ -2331,7 +2331,7 @@
         "Jessica Livingston",
         "Robert Morris"
       ],
-      "checkedAt": "2026-11-21T14:43:29.439Z"
+      "checkedAt": "2026-12-21T15:34:30.034Z"
     },
     {
       "order": 115,
@@ -2351,7 +2351,7 @@
         "Robert Morris",
         "Geoff Ralston"
       ],
-      "checkedAt": "2026-11-21T14:43:29.757Z"
+      "checkedAt": "2026-12-21T15:34:30.469Z"
     },
     {
       "order": 116,
@@ -2365,7 +2365,7 @@
       "format": "essay",
       "extractorVersion": 3,
       "draftReaders": [],
-      "checkedAt": "2026-11-21T14:43:29.830Z"
+      "checkedAt": "2026-12-21T15:34:30.500Z"
     },
     {
       "order": 117,
@@ -2383,7 +2383,7 @@
         "Jessica Livingston",
         "Robert Morris"
       ],
-      "checkedAt": "2026-11-21T14:43:30.148Z"
+      "checkedAt": "2026-12-21T15:34:30.906Z"
     },
     {
       "order": 118,
@@ -2397,7 +2397,7 @@
       "format": "essay",
       "extractorVersion": 3,
       "draftReaders": [],
-      "checkedAt": "2026-11-21T14:43:30.216Z"
+      "checkedAt": "2026-12-21T15:34:30.936Z"
     },
     {
       "order": 119,
@@ -2411,7 +2411,7 @@
       "format": "essay",
       "extractorVersion": 3,
       "draftReaders": [],
-      "checkedAt": "2026-11-21T14:43:30.538Z"
+      "checkedAt": "2026-12-21T15:34:31.337Z"
     },
     {
       "order": 120,
@@ -2427,7 +2427,7 @@
       "draftReaders": [
         "Jessica Livingston"
       ],
-      "checkedAt": "2026-11-21T14:43:30.604Z"
+      "checkedAt": "2026-12-21T15:34:31.364Z"
     },
     {
       "order": 121,
@@ -2447,7 +2447,7 @@
         "Jessica Livingston",
         "Robert Morris"
       ],
-      "checkedAt": "2026-11-21T14:43:30.928Z"
+      "checkedAt": "2026-12-21T15:34:31.776Z"
     },
     {
       "order": 122,
@@ -2465,7 +2465,7 @@
         "Jessica Livingston",
         "Fred Wilson"
       ],
-      "checkedAt": "2026-11-21T14:43:30.993Z"
+      "checkedAt": "2026-12-21T15:34:31.801Z"
     },
     {
       "order": 123,
@@ -2479,7 +2479,7 @@
       "format": "essay",
       "extractorVersion": 3,
       "draftReaders": [],
-      "checkedAt": "2026-11-21T14:43:31.316Z"
+      "checkedAt": "2026-12-21T15:34:32.215Z"
     },
     {
       "order": 124,
@@ -2502,7 +2502,7 @@
         "Aydin Senkut",
         "Fred Wilson"
       ],
-      "checkedAt": "2026-11-21T14:43:31.380Z"
+      "checkedAt": "2026-12-21T15:34:32.236Z"
     },
     {
       "order": 125,
@@ -2516,7 +2516,7 @@
       "format": "essay",
       "extractorVersion": 3,
       "draftReaders": [],
-      "checkedAt": "2026-11-21T14:43:31.703Z"
+      "checkedAt": "2026-12-21T15:34:32.652Z"
     },
     {
       "order": 126,
@@ -2533,7 +2533,7 @@
         "Trevor Blackwell",
         "Jessica Livingston"
       ],
-      "checkedAt": "2026-11-21T14:43:31.764Z"
+      "checkedAt": "2026-12-21T15:34:32.674Z"
     },
     {
       "order": 127,
@@ -2553,7 +2553,7 @@
         "Robert Morris",
         "Fred Wilson"
       ],
-      "checkedAt": "2026-11-21T14:43:32.100Z"
+      "checkedAt": "2026-12-21T15:34:33.094Z"
     },
     {
       "order": 128,
@@ -2574,7 +2574,7 @@
         "Emmett Shear",
         "Fred Wilson"
       ],
-      "checkedAt": "2026-11-21T14:43:32.153Z"
+      "checkedAt": "2026-12-21T15:34:33.111Z"
     },
     {
       "order": 129,
@@ -2593,7 +2593,7 @@
         "Robert Morris",
         "Fred Wilson"
       ],
-      "checkedAt": "2026-11-21T14:43:32.485Z"
+      "checkedAt": "2026-12-21T15:34:33.528Z"
     },
     {
       "order": 130,
@@ -2614,7 +2614,7 @@
         "Emmet Shear",
         "Fred Wilson"
       ],
-      "checkedAt": "2026-11-21T14:43:32.549Z"
+      "checkedAt": "2026-12-21T15:34:33.547Z"
     },
     {
       "order": 131,
@@ -2628,7 +2628,7 @@
       "format": "essay",
       "extractorVersion": 3,
       "draftReaders": [],
-      "checkedAt": "2026-11-21T14:43:32.876Z"
+      "checkedAt": "2026-12-21T15:34:33.966Z"
     },
     {
       "order": 132,
@@ -2647,7 +2647,7 @@
         "Paul Buchheit",
         "Robert Morris"
       ],
-      "checkedAt": "2026-11-21T14:43:32.938Z"
+      "checkedAt": "2026-12-21T15:34:33.977Z"
     },
     {
       "order": 133,
@@ -2666,7 +2666,7 @@
         "Jessica Livingston",
         "David Sloo"
       ],
-      "checkedAt": "2026-11-21T14:43:33.266Z"
+      "checkedAt": "2026-12-21T15:34:34.404Z"
     },
     {
       "order": 134,
@@ -2687,7 +2687,7 @@
         "Robert Morris",
         "Fred Wilson"
       ],
-      "checkedAt": "2026-11-21T14:43:33.324Z"
+      "checkedAt": "2026-12-21T15:34:34.414Z"
     },
     {
       "order": 135,
@@ -2706,7 +2706,7 @@
         "Jessica Livingston",
         "Robert Morris"
       ],
-      "checkedAt": "2026-11-21T14:43:33.657Z"
+      "checkedAt": "2026-12-21T15:34:34.843Z"
     },
     {
       "order": 136,
@@ -2720,7 +2720,7 @@
       "format": "essay",
       "extractorVersion": 3,
       "draftReaders": [],
-      "checkedAt": "2026-11-21T14:43:33.711Z"
+      "checkedAt": "2026-12-21T15:34:34.842Z"
     },
     {
       "order": 137,
@@ -2734,7 +2734,7 @@
       "format": "essay",
       "extractorVersion": 3,
       "draftReaders": [],
-      "checkedAt": "2026-11-21T14:43:34.051Z"
+      "checkedAt": "2026-12-21T15:34:35.276Z"
     },
     {
       "order": 138,
@@ -2754,7 +2754,7 @@
         "Robert Morris",
         "Fred Wilson"
       ],
-      "checkedAt": "2026-11-21T14:43:34.111Z"
+      "checkedAt": "2026-12-21T15:34:35.334Z"
     },
     {
       "order": 139,
@@ -2774,7 +2774,7 @@
         "Robert Morris",
         "Fred Wilson"
       ],
-      "checkedAt": "2026-11-21T14:43:34.439Z"
+      "checkedAt": "2026-12-21T15:34:35.705Z"
     },
     {
       "order": 140,
@@ -2795,7 +2795,7 @@
         "Robert Morris",
         "David Sloo"
       ],
-      "checkedAt": "2026-11-21T14:43:34.505Z"
+      "checkedAt": "2026-12-21T15:34:35.776Z"
     },
     {
       "order": 141,
@@ -2809,7 +2809,7 @@
       "format": "essay",
       "extractorVersion": 3,
       "draftReaders": [],
-      "checkedAt": "2026-11-21T14:43:34.831Z"
+      "checkedAt": "2026-12-21T15:34:36.145Z"
     },
     {
       "order": 142,
@@ -2832,7 +2832,7 @@
         "Robert Morris",
         "David Sloo"
       ],
-      "checkedAt": "2026-11-21T14:43:34.900Z"
+      "checkedAt": "2026-12-21T15:34:36.256Z"
     },
     {
       "order": 143,
@@ -2851,7 +2851,7 @@
         "Jessica Livingston",
         "Robert Morris"
       ],
-      "checkedAt": "2026-11-21T14:43:35.226Z"
+      "checkedAt": "2026-12-21T15:34:36.574Z"
     },
     {
       "order": 144,
@@ -2872,7 +2872,7 @@
         "Robert Morris",
         "Fred Wilson"
       ],
-      "checkedAt": "2026-11-21T14:43:35.291Z"
+      "checkedAt": "2026-12-21T15:34:36.692Z"
     },
     {
       "order": 145,
@@ -2890,7 +2890,7 @@
         "Jessica Livingston",
         "Jackie McDonough"
       ],
-      "checkedAt": "2026-11-21T14:43:35.615Z"
+      "checkedAt": "2026-12-21T15:34:37.006Z"
     },
     {
       "order": 146,
@@ -2907,7 +2907,7 @@
         "Trevor Blackwell",
         "Jessica Livingston"
       ],
-      "checkedAt": "2026-11-21T14:43:35.685Z"
+      "checkedAt": "2026-12-21T15:34:37.127Z"
     },
     {
       "order": 147,
@@ -2929,7 +2929,7 @@
         "Jessica Livingston",
         "Robert Morris"
       ],
-      "checkedAt": "2026-11-21T14:43:36.005Z"
+      "checkedAt": "2026-12-21T15:34:37.445Z"
     },
     {
       "order": 148,
@@ -2947,7 +2947,7 @@
         "Jessica Livingston",
         "Robert Morris"
       ],
-      "checkedAt": "2026-11-21T14:43:36.078Z"
+      "checkedAt": "2026-12-21T15:34:37.562Z"
     },
     {
       "order": 149,
@@ -2961,7 +2961,7 @@
       "format": "essay",
       "extractorVersion": 3,
       "draftReaders": [],
-      "checkedAt": "2026-11-21T14:43:36.394Z"
+      "checkedAt": "2026-12-21T15:34:37.872Z"
     },
     {
       "order": 150,
@@ -2975,7 +2975,7 @@
       "format": "essay",
       "extractorVersion": 3,
       "draftReaders": [],
-      "checkedAt": "2026-11-21T14:43:36.467Z"
+      "checkedAt": "2026-12-21T15:34:37.987Z"
     },
     {
       "order": 151,
@@ -2994,7 +2994,7 @@
         "Harjeet Taggar",
         "Kulveer Taggar"
       ],
-      "checkedAt": "2026-11-21T14:43:36.789Z"
+      "checkedAt": "2026-12-21T15:34:38.308Z"
     },
     {
       "order": 152,
@@ -3008,7 +3008,7 @@
       "format": "essay",
       "extractorVersion": 3,
       "draftReaders": [],
-      "checkedAt": "2026-11-21T14:43:36.854Z"
+      "checkedAt": "2026-12-21T15:34:38.422Z"
     },
     {
       "order": 153,
@@ -3029,7 +3029,7 @@
         "Mark Nitzberg",
         "Peter Norvig"
       ],
-      "checkedAt": "2026-11-21T14:43:37.190Z"
+      "checkedAt": "2026-12-21T15:34:38.794Z"
     },
     {
       "order": 154,
@@ -3050,7 +3050,7 @@
         "Peter Norvig",
         "Robert Morris"
       ],
-      "checkedAt": "2026-11-21T14:43:37.244Z"
+      "checkedAt": "2026-12-21T15:34:38.858Z"
     },
     {
       "order": 155,
@@ -3064,7 +3064,7 @@
       "format": "essay",
       "extractorVersion": 3,
       "draftReaders": [],
-      "checkedAt": "2026-11-21T14:43:37.579Z"
+      "checkedAt": "2026-12-21T15:34:39.227Z"
     },
     {
       "order": 156,
@@ -3089,7 +3089,7 @@
         "Sergei Tsarev",
         "Stephen Wolfram"
       ],
-      "checkedAt": "2026-11-21T14:43:37.629Z"
+      "checkedAt": "2026-12-21T15:34:39.288Z"
     },
     {
       "order": 157,
@@ -3103,7 +3103,7 @@
       "format": "essay",
       "extractorVersion": 3,
       "draftReaders": [],
-      "checkedAt": "2026-11-21T14:43:37.973Z"
+      "checkedAt": "2026-12-21T15:34:39.660Z"
     },
     {
       "order": 158,
@@ -3127,7 +3127,7 @@
         "Gary Sabot",
         "Joshua Schachter"
       ],
-      "checkedAt": "2026-11-21T14:43:38.016Z"
+      "checkedAt": "2026-12-21T15:34:39.723Z"
     },
     {
       "order": 159,
@@ -3141,7 +3141,7 @@
       "format": "essay",
       "extractorVersion": 3,
       "draftReaders": [],
-      "checkedAt": "2026-11-21T14:43:38.370Z"
+      "checkedAt": "2026-12-21T15:34:40.090Z"
     },
     {
       "order": 160,
@@ -3160,7 +3160,7 @@
         "Hutch Fishman",
         "Robert Morris"
       ],
-      "checkedAt": "2026-11-21T14:43:38.533Z"
+      "checkedAt": "2026-12-21T15:34:40.220Z"
     },
     {
       "order": 161,
@@ -3174,7 +3174,7 @@
       "format": "essay",
       "extractorVersion": 3,
       "draftReaders": [],
-      "checkedAt": "2026-11-21T14:43:38.759Z"
+      "checkedAt": "2026-12-21T15:34:40.524Z"
     },
     {
       "order": 162,
@@ -3188,7 +3188,7 @@
       "format": "essay",
       "extractorVersion": 3,
       "draftReaders": [],
-      "checkedAt": "2026-11-21T14:43:38.923Z"
+      "checkedAt": "2026-12-21T15:34:40.660Z"
     },
     {
       "order": 163,
@@ -3206,7 +3206,7 @@
         "Jessica Livingston",
         "Robert Morris"
       ],
-      "checkedAt": "2026-11-21T14:43:39.161Z"
+      "checkedAt": "2026-12-21T15:34:41.018Z"
     },
     {
       "order": 164,
@@ -3225,7 +3225,7 @@
         "Jessica Livingston",
         "Robert Morris"
       ],
-      "checkedAt": "2026-11-21T14:43:39.312Z"
+      "checkedAt": "2026-12-21T15:34:41.090Z"
     },
     {
       "order": 165,
@@ -3239,7 +3239,7 @@
       "format": "essay",
       "extractorVersion": 3,
       "draftReaders": [],
-      "checkedAt": "2026-11-21T14:43:39.546Z"
+      "checkedAt": "2026-12-21T15:34:41.442Z"
     },
     {
       "order": 166,
@@ -3257,7 +3257,7 @@
         "Jessica Livingston",
         "Robert Morris"
       ],
-      "checkedAt": "2026-11-21T14:43:39.707Z"
+      "checkedAt": "2026-12-21T15:34:41.531Z"
     },
     {
       "order": 167,
@@ -3276,7 +3276,7 @@
         "Greg McAdoo",
         "Robert Morris"
       ],
-      "checkedAt": "2026-11-21T14:43:39.944Z"
+      "checkedAt": "2026-12-21T15:34:41.933Z"
     },
     {
       "order": 168,
@@ -3293,7 +3293,7 @@
         "Jessica Livingston",
         "Robert Morris"
       ],
-      "checkedAt": "2026-11-21T14:43:40.107Z"
+      "checkedAt": "2026-12-21T15:34:42.020Z"
     },
     {
       "order": 169,
@@ -3307,7 +3307,7 @@
       "format": "essay",
       "extractorVersion": 3,
       "draftReaders": [],
-      "checkedAt": "2026-11-21T14:43:40.335Z"
+      "checkedAt": "2026-12-21T15:34:42.363Z"
     },
     {
       "order": 170,
@@ -3321,7 +3321,7 @@
       "format": "essay",
       "extractorVersion": 3,
       "draftReaders": [],
-      "checkedAt": "2026-11-21T14:43:40.496Z"
+      "checkedAt": "2026-12-21T15:34:42.455Z"
     },
     {
       "order": 171,
@@ -3335,7 +3335,7 @@
       "format": "essay",
       "extractorVersion": 3,
       "draftReaders": [],
-      "checkedAt": "2026-11-21T14:43:40.723Z"
+      "checkedAt": "2026-12-21T15:34:42.796Z"
     },
     {
       "order": 172,
@@ -3359,7 +3359,7 @@
         "Olin Shivers",
         "Chris Small"
       ],
-      "checkedAt": "2026-11-21T14:43:40.903Z"
+      "checkedAt": "2026-12-21T15:34:42.944Z"
     },
     {
       "order": 173,
@@ -3383,7 +3383,7 @@
         "Fred Wilson",
         "Stephen Wolfram"
       ],
-      "checkedAt": "2026-11-21T14:43:41.118Z"
+      "checkedAt": "2026-12-21T15:34:43.232Z"
     },
     {
       "order": 174,
@@ -3406,7 +3406,7 @@
         "Fred Wilson",
         "Stephen Wolfram"
       ],
-      "checkedAt": "2026-11-21T14:43:41.296Z"
+      "checkedAt": "2026-12-21T15:34:43.380Z"
     },
     {
       "order": 175,
@@ -3426,7 +3426,7 @@
         "Jessica Livingston",
         "Robert Morris"
       ],
-      "checkedAt": "2026-11-21T14:43:41.517Z"
+      "checkedAt": "2026-12-21T15:34:43.668Z"
     },
     {
       "order": 176,
@@ -3440,7 +3440,7 @@
       "format": "essay",
       "extractorVersion": 3,
       "draftReaders": [],
-      "checkedAt": "2026-11-21T14:43:41.684Z"
+      "checkedAt": "2026-12-21T15:34:43.806Z"
     },
     {
       "order": 177,
@@ -3460,7 +3460,7 @@
         "Jessica Livingston",
         "Peter Norvig"
       ],
-      "checkedAt": "2026-11-21T14:43:41.906Z"
+      "checkedAt": "2026-12-21T15:34:44.126Z"
     },
     {
       "order": 178,
@@ -3474,7 +3474,7 @@
       "format": "essay",
       "extractorVersion": 3,
       "draftReaders": [],
-      "checkedAt": "2026-11-21T14:43:42.071Z"
+      "checkedAt": "2026-12-21T15:34:44.239Z"
     },
     {
       "order": 179,
@@ -3488,7 +3488,7 @@
       "format": "essay",
       "extractorVersion": 3,
       "draftReaders": [],
-      "checkedAt": "2026-11-21T14:43:42.303Z"
+      "checkedAt": "2026-12-21T15:34:44.563Z"
     },
     {
       "order": 180,
@@ -3512,7 +3512,7 @@
         "David Sloo",
         "Aaron Swartz"
       ],
-      "checkedAt": "2026-11-21T14:43:42.463Z"
+      "checkedAt": "2026-12-21T15:34:44.678Z"
     },
     {
       "order": 181,
@@ -3530,7 +3530,7 @@
         "Jessica Livingston",
         "Robert Morris"
       ],
-      "checkedAt": "2026-11-21T14:43:42.692Z"
+      "checkedAt": "2026-12-21T15:34:44.992Z"
     },
     {
       "order": 182,
@@ -3551,7 +3551,7 @@
         "Aaron Swartz",
         "Jeff Weiner"
       ],
-      "checkedAt": "2026-11-21T14:43:42.849Z"
+      "checkedAt": "2026-12-21T15:34:45.121Z"
     },
     {
       "order": 183,
@@ -3575,7 +3575,7 @@
         "Zak Stone",
         "Aaron Swartz"
       ],
-      "checkedAt": "2026-11-21T14:43:43.097Z"
+      "checkedAt": "2026-12-21T15:34:45.483Z"
     },
     {
       "order": 184,
@@ -3594,7 +3594,7 @@
         "Jessica Livingston",
         "Robert Morris"
       ],
-      "checkedAt": "2026-11-21T14:43:43.238Z"
+      "checkedAt": "2026-12-21T15:34:45.555Z"
     },
     {
       "order": 185,
@@ -3608,7 +3608,7 @@
       "format": "essay",
       "extractorVersion": 3,
       "draftReaders": [],
-      "checkedAt": "2026-11-21T14:43:43.491Z"
+      "checkedAt": "2026-12-21T15:34:45.920Z"
     },
     {
       "order": 186,
@@ -3628,7 +3628,7 @@
         "Zak Stone",
         "Aaron Swartz"
       ],
-      "checkedAt": "2026-11-21T14:43:43.632Z"
+      "checkedAt": "2026-12-21T15:34:45.989Z"
     },
     {
       "order": 187,
@@ -3648,7 +3648,7 @@
         "Jessica Livingston",
         "Evan Williams"
       ],
-      "checkedAt": "2026-11-21T14:43:43.883Z"
+      "checkedAt": "2026-12-21T15:34:46.350Z"
     },
     {
       "order": 188,
@@ -3662,7 +3662,7 @@
       "format": "essay",
       "extractorVersion": 3,
       "draftReaders": [],
-      "checkedAt": "2026-11-21T14:43:44.021Z"
+      "checkedAt": "2026-12-21T15:34:46.425Z"
     },
     {
       "order": 189,
@@ -3680,7 +3680,7 @@
         "Jessica Livingston",
         "Robert Morris"
       ],
-      "checkedAt": "2026-11-21T14:43:44.284Z"
+      "checkedAt": "2026-12-21T15:34:46.834Z"
     },
     {
       "order": 190,
@@ -3696,7 +3696,7 @@
       "draftReaders": [
         "Jessica Livingston"
       ],
-      "checkedAt": "2026-11-21T14:43:44.415Z"
+      "checkedAt": "2026-12-21T15:34:46.905Z"
     },
     {
       "order": 191,
@@ -3717,7 +3717,7 @@
         "Jackie McDonough",
         "Robert Morris"
       ],
-      "checkedAt": "2026-11-21T14:43:44.670Z"
+      "checkedAt": "2026-12-21T15:34:47.263Z"
     },
     {
       "order": 192,
@@ -3736,7 +3736,7 @@
         "Jessica Livingston",
         "Robert Morris"
       ],
-      "checkedAt": "2026-11-21T14:43:44.807Z"
+      "checkedAt": "2026-12-21T15:34:47.349Z"
     },
     {
       "order": 193,
@@ -3750,7 +3750,7 @@
       "format": "essay",
       "extractorVersion": 3,
       "draftReaders": [],
-      "checkedAt": "2026-11-21T14:43:45.064Z"
+      "checkedAt": "2026-12-21T15:34:47.692Z"
     },
     {
       "order": 194,
@@ -3764,7 +3764,7 @@
       "format": "essay",
       "extractorVersion": 3,
       "draftReaders": [],
-      "checkedAt": "2026-11-21T14:43:45.205Z"
+      "checkedAt": "2026-12-21T15:34:47.780Z"
     },
     {
       "order": 195,
@@ -3785,7 +3785,7 @@
         "Eric Raymond",
         "several anonymous CS professors"
       ],
-      "checkedAt": "2026-11-21T14:43:45.453Z"
+      "checkedAt": "2026-12-21T15:34:48.128Z"
     },
     {
       "order": 196,
@@ -3799,7 +3799,7 @@
       "format": "essay",
       "extractorVersion": 3,
       "draftReaders": [],
-      "checkedAt": "2026-11-21T14:43:45.595Z"
+      "checkedAt": "2026-12-21T15:34:48.209Z"
     },
     {
       "order": 197,
@@ -3818,7 +3818,7 @@
         "Jessica Livingston",
         "Robert Morris"
       ],
-      "checkedAt": "2026-11-21T14:43:45.851Z"
+      "checkedAt": "2026-12-21T15:34:48.621Z"
     },
     {
       "order": 198,
@@ -3844,7 +3844,7 @@
         "Lisa Randall",
         "Aaron Swartz"
       ],
-      "checkedAt": "2026-11-21T14:43:45.983Z"
+      "checkedAt": "2026-12-21T15:34:48.697Z"
     },
     {
       "order": 199,
@@ -3867,7 +3867,7 @@
         "Robert Morris",
         "Eric Raymond"
       ],
-      "checkedAt": "2026-11-21T14:43:46.239Z"
+      "checkedAt": "2026-12-21T15:34:49.054Z"
     },
     {
       "order": 200,
@@ -3887,7 +3887,7 @@
         "Jackie McDonough",
         "Robert Morris"
       ],
-      "checkedAt": "2026-11-21T14:43:46.375Z"
+      "checkedAt": "2026-12-21T15:34:49.133Z"
     },
     {
       "order": 201,
@@ -3901,7 +3901,7 @@
       "format": "essay",
       "extractorVersion": 3,
       "draftReaders": [],
-      "checkedAt": "2026-11-21T14:43:46.628Z"
+      "checkedAt": "2026-12-21T15:34:49.491Z"
     },
     {
       "order": 202,
@@ -3915,7 +3915,7 @@
       "format": "essay",
       "extractorVersion": 3,
       "draftReaders": [],
-      "checkedAt": "2026-11-21T14:43:46.772Z"
+      "checkedAt": "2026-12-21T15:34:49.622Z"
     },
     {
       "order": 203,
@@ -3935,7 +3935,7 @@
         "Jessica Livingston",
         "Robert Morris"
       ],
-      "checkedAt": "2026-11-21T14:43:47.021Z"
+      "checkedAt": "2026-12-21T15:34:49.923Z"
     },
     {
       "order": 204,
@@ -3956,7 +3956,7 @@
         "Jackie McDonough",
         "Robert Morris"
       ],
-      "checkedAt": "2026-11-21T14:43:47.171Z"
+      "checkedAt": "2026-12-21T15:34:50.065Z"
     },
     {
       "order": 205,
@@ -3970,7 +3970,7 @@
       "format": "essay",
       "extractorVersion": 3,
       "draftReaders": [],
-      "checkedAt": "2026-11-21T14:43:47.410Z"
+      "checkedAt": "2026-12-21T15:34:50.361Z"
     },
     {
       "order": 206,
@@ -3984,7 +3984,7 @@
       "format": "essay",
       "extractorVersion": 3,
       "draftReaders": [],
-      "checkedAt": "2026-11-21T14:43:47.566Z"
+      "checkedAt": "2026-12-21T15:34:50.553Z"
     },
     {
       "order": 207,
@@ -3998,7 +3998,7 @@
       "format": "essay",
       "extractorVersion": 3,
       "draftReaders": [],
-      "checkedAt": "2026-11-21T14:43:47.808Z"
+      "checkedAt": "2026-12-21T15:34:50.793Z"
     },
     {
       "order": 208,
@@ -4012,7 +4012,7 @@
       "format": "essay",
       "extractorVersion": 3,
       "draftReaders": [],
-      "checkedAt": "2026-11-21T14:43:47.987Z"
+      "checkedAt": "2026-12-21T15:34:51.000Z"
     },
     {
       "order": 209,
@@ -4040,7 +4040,7 @@
         "David Weinberger",
         "Steven Wolfram"
       ],
-      "checkedAt": "2026-11-21T14:43:48.194Z"
+      "checkedAt": "2026-12-21T15:34:51.231Z"
     },
     {
       "order": 210,
@@ -4061,7 +4061,7 @@
         "Eric Raymond",
         "Bob van der Zwaan"
       ],
-      "checkedAt": "2026-11-21T14:43:48.386Z"
+      "checkedAt": "2026-12-21T15:34:51.439Z"
     },
     {
       "order": 211,
@@ -4081,7 +4081,7 @@
         "Eric Raymond",
         "Richard Jowsey"
       ],
-      "checkedAt": "2026-11-21T14:43:48.583Z"
+      "checkedAt": "2026-12-21T15:34:51.666Z"
     },
     {
       "order": 212,
@@ -4100,7 +4100,7 @@
         "Dan Giffin",
         "Lisa Randall"
       ],
-      "checkedAt": "2026-11-21T14:43:48.790Z"
+      "checkedAt": "2026-12-21T15:34:51.876Z"
     },
     {
       "order": 213,
@@ -4114,7 +4114,7 @@
       "format": "essay",
       "extractorVersion": 3,
       "draftReaders": [],
-      "checkedAt": "2026-11-21T14:43:48.972Z"
+      "checkedAt": "2026-12-21T15:34:52.102Z"
     },
     {
       "order": 214,
@@ -4132,7 +4132,7 @@
         "Robert Morris",
         "Dan Giffin"
       ],
-      "checkedAt": "2026-11-21T14:43:49.191Z"
+      "checkedAt": "2026-12-21T15:34:52.320Z"
     },
     {
       "order": 215,
@@ -4152,7 +4152,7 @@
         "Eric Raymond",
         "Jackie Weicker"
       ],
-      "checkedAt": "2026-11-21T14:43:49.372Z"
+      "checkedAt": "2026-12-21T15:34:52.536Z"
     },
     {
       "order": 216,
@@ -4170,7 +4170,7 @@
         "Trevor Blackwell",
         "Dan Giffin"
       ],
-      "checkedAt": "2026-11-21T14:43:49.583Z"
+      "checkedAt": "2026-12-21T15:34:52.755Z"
     },
     {
       "order": 217,
@@ -4184,7 +4184,7 @@
       "format": "essay",
       "extractorVersion": 3,
       "draftReaders": [],
-      "checkedAt": "2026-11-21T14:43:49.762Z"
+      "checkedAt": "2026-12-21T15:34:52.978Z"
     },
     {
       "order": 218,
@@ -4200,7 +4200,7 @@
       "draftReaders": [
         "Sarah Harlin"
       ],
-      "checkedAt": "2026-11-21T14:43:49.981Z"
+      "checkedAt": "2026-12-21T15:34:53.193Z"
     },
     {
       "order": 219,
@@ -4214,7 +4214,7 @@
       "format": "essay",
       "extractorVersion": 3,
       "draftReaders": [],
-      "checkedAt": "2026-11-21T14:43:50.153Z"
+      "checkedAt": "2026-12-21T15:34:53.422Z"
     },
     {
       "order": 220,
@@ -4228,7 +4228,7 @@
       "format": "essay",
       "extractorVersion": 3,
       "draftReaders": [],
-      "checkedAt": "2026-11-21T14:43:50.370Z"
+      "checkedAt": "2026-12-21T15:34:53.632Z"
     },
     {
       "order": 221,
@@ -4242,7 +4242,7 @@
       "format": "essay",
       "extractorVersion": 3,
       "draftReaders": [],
-      "checkedAt": "2026-11-21T14:43:50.545Z"
+      "checkedAt": "2026-12-21T15:34:53.856Z"
     },
     {
       "order": 222,
@@ -4256,7 +4256,7 @@
       "format": "essay",
       "extractorVersion": 3,
       "draftReaders": [],
-      "checkedAt": "2026-11-21T14:43:50.764Z"
+      "checkedAt": "2026-12-21T15:34:54.059Z"
     },
     {
       "order": 223,
@@ -4270,7 +4270,7 @@
       "format": "essay",
       "extractorVersion": 3,
       "draftReaders": [],
-      "checkedAt": "2026-11-21T14:43:50.938Z"
+      "checkedAt": "2026-12-21T15:34:54.291Z"
     },
     {
       "order": 224,
@@ -4284,7 +4284,7 @@
       "format": "essay",
       "extractorVersion": 3,
       "draftReaders": [],
-      "checkedAt": "2026-11-21T14:43:51.150Z"
+      "checkedAt": "2026-12-21T15:34:54.493Z"
     },
     {
       "order": 225,
@@ -4305,7 +4305,7 @@
         "Ken Anderson",
         "Dan Giffin"
       ],
-      "checkedAt": "2026-11-21T14:43:51.343Z"
+      "checkedAt": "2026-12-21T15:34:54.738Z"
     },
     {
       "order": 226,
@@ -4319,7 +4319,7 @@
       "format": "essay",
       "extractorVersion": 3,
       "draftReaders": [],
-      "checkedAt": "2026-11-21T14:43:51.544Z"
+      "checkedAt": "2026-12-21T15:34:54.947Z"
     },
     {
       "order": 227,
@@ -4333,7 +4333,7 @@
       "format": "essay",
       "extractorVersion": 3,
       "draftReaders": [],
-      "checkedAt": "2026-11-21T14:43:51.740Z"
+      "checkedAt": "2026-12-21T15:34:55.165Z"
     },
     {
       "order": 228,
@@ -4347,7 +4347,7 @@
       "format": "essay",
       "extractorVersion": 3,
       "draftReaders": [],
-      "checkedAt": "2026-11-21T14:43:51.937Z"
+      "checkedAt": "2026-12-21T15:34:55.384Z"
     },
     {
       "order": 229,
@@ -4361,7 +4361,7 @@
       "format": "essay",
       "extractorVersion": 3,
       "draftReaders": [],
-      "checkedAt": "2026-11-21T14:43:52.133Z"
+      "checkedAt": "2026-12-21T15:34:55.594Z"
     },
     {
       "order": 230,
@@ -4375,7 +4375,7 @@
       "format": "essay",
       "extractorVersion": 3,
       "draftReaders": [],
-      "checkedAt": "2026-11-21T14:43:52.325Z"
+      "checkedAt": "2026-12-21T15:34:55.815Z"
     },
     {
       "order": 231,
@@ -4389,7 +4389,7 @@
       "format": "essay",
       "extractorVersion": 3,
       "draftReaders": [],
-      "checkedAt": "2026-11-21T14:43:52.520Z"
+      "checkedAt": "2026-12-21T15:34:56.025Z"
     },
     {
       "order": 232,
@@ -4403,7 +4403,7 @@
       "format": "text chapter",
       "extractorVersion": 3,
       "draftReaders": [],
-      "checkedAt": "2026-11-21T14:43:52.792Z"
+      "checkedAt": "2026-12-21T15:34:56.577Z"
     },
     {
       "order": 233,
@@ -4417,7 +4417,7 @@
       "format": "text chapter",
       "extractorVersion": 3,
       "draftReaders": [],
-      "checkedAt": "2026-11-21T14:43:52.879Z"
+      "checkedAt": "2026-12-21T15:34:56.595Z"
     },
     {
       "order": 234,
@@ -4431,7 +4431,7 @@
       "format": "essay",
       "extractorVersion": 3,
       "draftReaders": [],
-      "checkedAt": "2026-11-21T14:43:53.183Z"
+      "checkedAt": "2026-12-21T15:34:57.004Z"
     },
     {
       "order": 235,
@@ -4445,7 +4445,7 @@
       "format": "essay",
       "extractorVersion": 3,
       "draftReaders": [],
-      "checkedAt": "2026-11-21T14:43:53.263Z"
+      "checkedAt": "2026-12-21T15:34:57.190Z"
     }
   ]
 }
